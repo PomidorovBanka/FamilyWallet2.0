@@ -10,7 +10,7 @@ public class FinancialGoalService
 
     public FinancialGoalService(
         FamilyWalletData data,
-        TransactionService transactionService)
+        ITransactionService transactionService)
     {
         _data = data;
         _transactionService = transactionService;

@@ -1,3 +1,4 @@
+
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,14 +9,17 @@ namespace FamilyWallet.Core.Services
 {
     public class TransactionService : ITransactionService
     {
-        private readonly List<TransactionModel> _transactions;
+        private readonly ICollection<TransactionModel> _transactions;
 
-        public TransactionService(FamilyWalletData data)
+        public TransactionService(
+            ICollection<TransactionModel> transactions)
         {
-            _transactions = data.Transactions;
+            _transactions = transactions
+                ?? throw new ArgumentNullException(nameof(transactions));
         }
 
-        public IReadOnlyList<TransactionModel> Transactions => _transactions;
+        public IReadOnlyList<TransactionModel> Transactions =>
+            _transactions.ToList();
 
         public void AddTransaction(
             string category,
@@ -23,10 +27,12 @@ namespace FamilyWallet.Core.Services
             bool isIncome)
         {
             if (string.IsNullOrWhiteSpace(category))
-                throw new ArgumentException("Категорія не може бути порожньою.");
+                throw new ArgumentException(
+                    "Категорія не може бути порожньою.");
 
             if (amount <= 0)
-                throw new ArgumentException("Сума має бути більшою за нуль.");
+                throw new ArgumentException(
+                    "Сума має бути більшою за нуль.");
 
             var transaction = new TransactionModel
             {

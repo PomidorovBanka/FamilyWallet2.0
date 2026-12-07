@@ -13,7 +13,10 @@ CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo("uk-UA");
 CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("uk-UA");
 
 var data = new FamilyWalletData();
-var transactionService = new TransactionService(data);
+
+ITransactionService transactionService =
+    new TransactionService(data.Transactions);
+
 var analyticsService = new AnalyticsService(data.Transactions);
 var budgetService = new BudgetService(data);
 var goalService = new FinancialGoalService(data, transactionService);
