@@ -5,7 +5,7 @@
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
         <IsPackable>false</IsPackable>
-        <RootNamespace>FamilyWalltet.Test</RootNamespace>
+        <RootNamespace>FamilyWallet.Test</RootNamespace>
     </PropertyGroup>
 
     <ItemGroup>
