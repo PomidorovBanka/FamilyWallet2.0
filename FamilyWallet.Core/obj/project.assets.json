@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\super\\OneDrive\\Рабочий стол\\FamilyWallet2.0\\FamilyWallet.Core\\FamilyWallet.Core.csproj",
+      "projectUniqueName": "C:\\GitHub\\FamilyWallet2.0\\FamilyWallet.Core\\FamilyWallet.Core.csproj",
       "projectName": "FamilyWallet.Core",
-      "projectPath": "C:\\Users\\super\\OneDrive\\Рабочий стол\\FamilyWallet2.0\\FamilyWallet.Core\\FamilyWallet.Core.csproj",
+      "projectPath": "C:\\GitHub\\FamilyWallet2.0\\FamilyWallet.Core\\FamilyWallet.Core.csproj",
       "packagesPath": "C:\\Users\\super\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\super\\OneDrive\\Рабочий стол\\FamilyWallet2.0\\FamilyWallet.Core\\obj\\",
+      "outputPath": "C:\\GitHub\\FamilyWallet2.0\\FamilyWallet.Core\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

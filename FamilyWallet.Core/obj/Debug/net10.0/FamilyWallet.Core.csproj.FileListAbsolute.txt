@@ -1,0 +1,12 @@
+C:\GitHub\FamilyWallet2.0\FamilyWallet.Core\bin\Debug\net10.0\FamilyWallet.Core.deps.json
+C:\GitHub\FamilyWallet2.0\FamilyWallet.Core\bin\Debug\net10.0\FamilyWallet.Core.dll
+C:\GitHub\FamilyWallet2.0\FamilyWallet.Core\bin\Debug\net10.0\FamilyWallet.Core.pdb
+C:\GitHub\FamilyWallet2.0\FamilyWallet.Core\obj\Debug\net10.0\FamilyWallet.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\FamilyWallet2.0\FamilyWallet.Core\obj\Debug\net10.0\FamilyWallet.Core.AssemblyInfoInputs.cache
+C:\GitHub\FamilyWallet2.0\FamilyWallet.Core\obj\Debug\net10.0\FamilyWallet.Core.AssemblyInfo.cs
+C:\GitHub\FamilyWallet2.0\FamilyWallet.Core\obj\Debug\net10.0\FamilyWallet.Core.csproj.CoreCompileInputs.cache
+C:\GitHub\FamilyWallet2.0\FamilyWallet.Core\obj\Debug\net10.0\FamilyWallet.Core.sourcelink.json
+C:\GitHub\FamilyWallet2.0\FamilyWallet.Core\obj\Debug\net10.0\FamilyWallet.Core.dll
+C:\GitHub\FamilyWallet2.0\FamilyWallet.Core\obj\Debug\net10.0\refint\FamilyWallet.Core.dll
+C:\GitHub\FamilyWallet2.0\FamilyWallet.Core\obj\Debug\net10.0\FamilyWallet.Core.pdb
+C:\GitHub\FamilyWallet2.0\FamilyWallet.Core\obj\Debug\net10.0\ref\FamilyWallet.Core.dll
