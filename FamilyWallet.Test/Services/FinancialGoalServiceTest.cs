@@ -1,14 +1,22 @@
 ﻿using FamilyWallet.Core.Models;
 using FamilyWallet.Core.Services;
+using Moq;
+using FamilyWallet.Core.Interfaces;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace FamilyWallet.Test.Services;
 
 public class FinancialGoalServiceTest
 {
-    private static FinancialGoalService CreateService(FamilyWalletData? data = null)
+    private static FinancialGoalService CreateService(
+    FamilyWalletData? data = null,
+    ITransactionService? transactionService = null)
     {
         var walletData = data ?? new FamilyWalletData();
-        var txService = new TransactionService(walletData);
+
+        var txService = transactionService ??
+                        new TransactionService(walletData);
+
         return new FinancialGoalService(walletData, txService);
     }
 
@@ -50,40 +58,83 @@ public class FinancialGoalServiceTest
             service.CreateGoal("Vacation", targetAmount, DateTime.Today.AddMonths(6)));
     }
 
+
+
     [Fact]
-    public void AddSavings_ValidAmountAndExistingGoal_UpdatesAmountAndAddsTransaction()
+    public void AddSavings_ValidAmountAndExistingGoal_UpdatesAmountAndAddsTransaction_Moq()
     {
         var data = new FamilyWalletData();
-        var service = CreateService(data);
-        var goal = service.CreateGoal("Car", 5000m, DateTime.Today.AddYears(1));
+        var mockTransactionService = new Mock<ITransactionService>();
+
+        mockTransactionService
+            .Setup(x => x.AddTransaction(
+                "Фінансова ціль: Авто",
+                1250m,
+                false));
+
+        var service = CreateService(data, mockTransactionService.Object);
+
+        var goal = service.CreateGoal(
+            "Авто",
+            5000m,
+            DateTime.Today.AddYears(1));
 
         service.AddSavings(goal.Id, 1250m);
 
         Assert.Equal(1250m, goal.CurrentAmount);
-        var tx = Assert.Single(data.Transactions);
-        Assert.Equal("Фінансова ціль: Car", tx.Category);
-        Assert.Equal(1250m, tx.Amount);
-        Assert.False(tx.IsIncome);
+
+        mockTransactionService.Verify(
+            x => x.AddTransaction(
+                "Фінансова ціль: Авто",
+                1250m,
+                false),
+            Times.Once);
     }
+
 
     [Theory]
     [InlineData(0)]
     [InlineData(-100)]
-    public void AddSavings_InvalidAmount_ThrowsArgumentOutOfRangeException(decimal amount)
+    public void AddSavings_InvalidAmount_ThrowsArgumentOutOfRangeException_Moq(
+    decimal amount)
     {
-        var data = new FamilyWalletData();
-        var service = CreateService(data);
-        var goal = service.CreateGoal("Car", 5000m, DateTime.Today.AddYears(1));
+        var mockTransactionService = new Mock<ITransactionService>();
+        var service = CreateService(
+            transactionService: mockTransactionService.Object);
 
-        Assert.Throws<ArgumentOutOfRangeException>(() => service.AddSavings(goal.Id, amount));
+        var goal = service.CreateGoal(
+            "Авто",
+            5000m,
+            DateTime.Today.AddYears(1));
+
+        Assert.Throws<ArgumentOutOfRangeException>(
+            () => service.AddSavings(goal.Id, amount));
+
+        mockTransactionService.Verify(
+            x => x.AddTransaction(
+                It.IsAny<string>(),
+                It.IsAny<decimal>(),
+                It.IsAny<bool>()),
+            Times.Never);
     }
 
     [Fact]
-    public void AddSavings_GoalNotFound_ThrowsArgumentException()
+    public void AddSavings_GoalNotFound_ThrowsArgumentException_Moq()
     {
-        var service = CreateService();
+        var mockTransactionService = new Mock<ITransactionService>();
 
-        Assert.Throws<ArgumentException>(() => service.AddSavings("missing-id", 100m));
+        var service = CreateService(
+            transactionService: mockTransactionService.Object);
+
+        Assert.Throws<ArgumentException>(
+            () => service.AddSavings("missing-id", 100m));
+
+        mockTransactionService.Verify(
+            x => x.AddTransaction(
+                It.IsAny<string>(),
+                It.IsAny<decimal>(),
+                It.IsAny<bool>()),
+            Times.Never);
     }
 
     [Fact]

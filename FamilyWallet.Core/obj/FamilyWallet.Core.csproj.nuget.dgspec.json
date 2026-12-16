@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\VS Community\\Git\\FamilyWallet_2\\FamilyWallet2.0\\FamilyWallet.Core\\FamilyWallet.Core.csproj": {}
+    "D:\\VS Community\\Git\\FamilyWallet_6laba\\FamilyWallet2.0\\FamilyWallet.Core\\FamilyWallet.Core.csproj": {}
   },
   "projects": {
-    "D:\\VS Community\\Git\\FamilyWallet_2\\FamilyWallet2.0\\FamilyWallet.Core\\FamilyWallet.Core.csproj": {
+    "D:\\VS Community\\Git\\FamilyWallet_6laba\\FamilyWallet2.0\\FamilyWallet.Core\\FamilyWallet.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\VS Community\\Git\\FamilyWallet_2\\FamilyWallet2.0\\FamilyWallet.Core\\FamilyWallet.Core.csproj",
+        "projectUniqueName": "D:\\VS Community\\Git\\FamilyWallet_6laba\\FamilyWallet2.0\\FamilyWallet.Core\\FamilyWallet.Core.csproj",
         "projectName": "FamilyWallet.Core",
-        "projectPath": "D:\\VS Community\\Git\\FamilyWallet_2\\FamilyWallet2.0\\FamilyWallet.Core\\FamilyWallet.Core.csproj",
+        "projectPath": "D:\\VS Community\\Git\\FamilyWallet_6laba\\FamilyWallet2.0\\FamilyWallet.Core\\FamilyWallet.Core.csproj",
         "packagesPath": "C:\\Users\\Марина\\.nuget\\packages\\",
-        "outputPath": "D:\\VS Community\\Git\\FamilyWallet_2\\FamilyWallet2.0\\FamilyWallet.Core\\obj\\",
+        "outputPath": "D:\\VS Community\\Git\\FamilyWallet_6laba\\FamilyWallet2.0\\FamilyWallet.Core\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

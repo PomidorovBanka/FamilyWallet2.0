@@ -3,17 +3,16 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FamilyWallet.Core", "FamilyWallet.Core\FamilyWallet.Core.csproj", "{37D88F14-3390-4697-A733-C990020A5152}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FamilyWallet.Core", "FamilyWallet.Core\FamilyWallet.Core.csproj", "{37D88F14-3390-4697-A733-C990020A5152}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FamilyWallet.App", "FamilyWallet.App\FamilyWallet.App.csproj", "{E3A2C4BE-EAA3-4579-B14E-44808008CD74}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FamilyWallet.App", "FamilyWallet.App\FamilyWallet.App.csproj", "{E3A2C4BE-EAA3-4579-B14E-44808008CD74}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FamilyWallet.Test", "FamilyWallet.Test\FamilyWallet.Test.csproj", "{DFCC323C-D7C9-4D8E-8302-B0736D9C1D7D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
-	EndGlobalSection
-	GlobalSection(SolutionProperties) = preSolution
-		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{37D88F14-3390-4697-A733-C990020A5152}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -24,5 +23,15 @@ Global
 		{E3A2C4BE-EAA3-4579-B14E-44808008CD74}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E3A2C4BE-EAA3-4579-B14E-44808008CD74}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E3A2C4BE-EAA3-4579-B14E-44808008CD74}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DFCC323C-D7C9-4D8E-8302-B0736D9C1D7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFCC323C-D7C9-4D8E-8302-B0736D9C1D7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFCC323C-D7C9-4D8E-8302-B0736D9C1D7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFCC323C-D7C9-4D8E-8302-B0736D9C1D7D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {68E056E9-7968-42E5-A7F8-DEF8C0D508B7}
 	EndGlobalSection
 EndGlobal

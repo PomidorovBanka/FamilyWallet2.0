@@ -8,6 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = FamilyWallet.Core
-build_property.ProjectDir = D:\VS Community\Git\FamilyWallet_2\FamilyWallet2.0\FamilyWallet.Core\
+build_property.ProjectDir = D:\VS Community\Git\FamilyWallet_6laba\FamilyWallet2.0\FamilyWallet.Core\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
